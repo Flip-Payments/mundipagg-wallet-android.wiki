@@ -1,7 +1,5 @@
 
-A listagem de cartão de créditos é feita a partir de uma consulta na API.
-
-Uma maneira fácil e rápida de realizar essa consulta é:
+A listagem de cartão de créditos é feita a partir de uma consulta na API e deve ser realizada da seguinte forma:
 
 #### Implementar a interface `CreditCardListCallbackInterface`
 
