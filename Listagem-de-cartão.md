@@ -37,7 +37,7 @@ public void onError(Throwable t) {
 #### Realizando a chamada na API
 
 ```java
-new CreditCardServiceLayer(this).getCreditCards(this);
+new CreditCardServiceLayer(this).getAllCreditCards(this);
 ```
 > new CreditCardServiceLayer(SEU_CONTEXT).getCreditCards(CREDIT_CARD_LIST_CALLBACK_INTERFACE);
 
