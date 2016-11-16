@@ -42,17 +42,17 @@ public class ScanCreditCardActivity extends DemoBaseActivity implements CreateCr
 
     @Override
     public void onSuccess(CreateCreditCardResponse response) {
-        // code
+        // cartão adicionado com sucesso
     }
 
     @Override
     public void responseServerError(CreateCreditCardResponse object, Response<CreateCreditCardResponse> response) {
-        // code
+        // erro no client
     }
 
     @Override
     public void onError(Throwable t) {
-        // code
+        // erro rude 
     }
 
 }
