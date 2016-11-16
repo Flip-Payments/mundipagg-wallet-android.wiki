@@ -44,7 +44,7 @@ new CreditCardServiceLayer(this).getAllCreditCards(this);
 Ao realizar essa chamada, será exibido um `Dialog` com a mensagem **Carregando os cartões..**. Caso você não queira que a SDK exiba essa mensagem, você pode rodar toda a chamada em background da seguinte forma:
 
 ```java
-new CreditCardServiceLayer(this, true).getCreditCards(this); // activity and disable feedback
+new CreditCardServiceLayer(this, true).getAllCreditCards(this); // activity and disable feedback
 ```
 
 ou
