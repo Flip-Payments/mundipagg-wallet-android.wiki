@@ -52,7 +52,7 @@ public class ScanCreditCardActivity extends DemoBaseActivity implements CreateCr
 
     @Override
     public void onError(Throwable t) {
-        // erro rude 
+        // errou feio, errou rude
     }
 
 }
