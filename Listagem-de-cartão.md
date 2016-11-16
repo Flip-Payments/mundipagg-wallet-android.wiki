@@ -1,10 +1,10 @@
 
 A listagem de cartão de créditos é feita a partir de uma consulta na API e deve ser realizada da seguinte forma:
 
-#### Implementar a interface `CreditCardListCallbackInterface`
+#### Implementar a interface `CreditCardListCallback`
 
 ```java
-public class ListCreditCardsActivity extends AppCompatActivity implements CreditCardListCallbackInterface {
+public class ListCreditCardsActivity extends AppCompatActivity implements CreditCardListCallback {
     // code code code
 }
 ```
