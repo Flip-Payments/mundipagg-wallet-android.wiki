@@ -39,7 +39,7 @@ public void onError(Throwable t) {
 ```java
 new CreditCardServiceLayer(this).getAllCreditCards(this);
 ```
-> new CreditCardServiceLayer(SEU_CONTEXT).getCreditCards(CREDIT_CARD_LIST_CALLBACK_INTERFACE);
+> new CreditCardServiceLayer(SEU_CONTEXT).getAllCreditCards(CREDIT_CARD_LIST_CALLBACK_INTERFACE);
 
 Ao realizar essa chamada, será exibido um `Dialog` com a mensagem **Carregando os cartões..**. Caso você não queira que a SDK exiba essa mensagem, você pode rodar toda a chamada em background da seguinte forma:
 
@@ -52,7 +52,7 @@ ou
 ```java
 CreditCardServiceLayer cardLayer = new CreditCardServiceLayer(this);
 cardLayer.disableFeedback();
-cardLayer.getCreditCards(this);
+cardLayer.getAllCreditCards(this);
 ```
 
 #### Obtendo os cartões no sucesso
