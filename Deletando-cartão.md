@@ -22,11 +22,6 @@ Exemplo:
     }
 
     @Override
-    public void responseServerError(CreditCardDeleteResponse object, Response<CreditCardDeleteResponse> response) {
-      
-    }
-
-    @Override
     public void onError(Throwable t) {
        
     } 
