@@ -46,11 +46,6 @@ public class ScanCreditCardActivity extends DemoBaseActivity implements CreateCr
     }
 
     @Override
-    public void responseServerError(CreateCreditCardResponse object, Response<CreateCreditCardResponse> response) {
-        // erro no client
-    }
-
-    @Override
     public void onError(Throwable t) {
         // errou feio, errou rude
     }
