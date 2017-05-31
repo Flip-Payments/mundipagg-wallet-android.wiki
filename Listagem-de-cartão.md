@@ -24,11 +24,6 @@ public void onSuccess(CreditCardListResponse response) {
 }
 
 @Override
-public void responseServerError(CreditCardListResponse object, Response<CreditCardListResponse> response) {
-   // code code code
-}
-
-@Override
 public void onError(Throwable t) {
    // code code code
 }
