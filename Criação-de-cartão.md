@@ -26,6 +26,21 @@ address.setCountry("US");
 newCreditCard.setBillingAddress(address);
 ```
 
+**Validar cartão**
+
+É possível realizar a validação do cartão com a seguinte opção:
+
+```java
+ newCreditCard.verifyCard(true);
+```
+
+Com esta opção habilitada, ao tentar cadastrar um cartão será feita uma cobrança no cartão seguido de um cancelamento desta cobrança.
+
+Caso não seja possível efetuar uma cobrança no cartão, será retornado uma exceção. 
+
+> `CardVerificationException`
+
+
 **Passe para o cartão novo para a SDK**
 
 > Não esqueça de implementar a `CreateCreditCardCallback`
